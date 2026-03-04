@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "NoiTu Solo Auto",
+  "version": "1.1",
+  "description": "Tự động vô hiệu hóa và xử lý chơi nối từ trên noitu.pro/solo",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://noitu.pro/solo"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["disable.js", "auto.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://noitu.pro/solo"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
