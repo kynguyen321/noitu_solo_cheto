@@ -1,2 +1,2 @@
-# noitu_solo_cheto
-My cheto game
+Tải tiện ích bằng file .zip
+chơi trên trang noitu.pro
